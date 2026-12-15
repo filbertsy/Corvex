@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+  <title id="title">Corvex</title>
+  <path fill="#f5f5f5" fill-rule="evenodd" d="M104 13H48C27 13 13 27 13 48v32c0 21 14 35 35 35h56V91H49c-7 0-11-4-11-11V48c0-7 4-11 11-11h55V13Z"/>
+  <path fill="#f5f5f5" d="M72 48h39L91 64l20 16H72L52 64l20-16Z"/>
+</svg>
